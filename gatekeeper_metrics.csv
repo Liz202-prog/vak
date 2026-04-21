@@ -1,0 +1,3 @@
+﻿Method,TP,FP,FN,TN,Precision,Recall,F1,Accuracy
+Baseline (hard rules),38,0,157,305,1.0,0.1949,0.3262,0.686
+IQI Gatekeeper,140,0,55,305,1.0,0.7179,0.8358,0.89
